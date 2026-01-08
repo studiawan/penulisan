@@ -19,3 +19,4 @@ To do list (sebagian) penulisan tugas akhir, tesis, dan disertasi. Gunakan [EYD 
 - Sebelum titik dua, tanpa spasi
 - "di" diberi spasi jika kata yang mengikuti menunjukkan tempat, contoh: di pasar. sehingga, pada kata "diekstrak" tidak ada spasi setelah "di"
 - awal paragraf indentasi menjorok sedikit
+- gambar tidak boleh _screenshot_ dari paper referensi atau screenshot dari internet. harus digambar ulang karena terkait lisensi.

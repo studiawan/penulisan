@@ -1,5 +1,7 @@
 # Penulisan
-To do list (sebagian) penulisan tugas akhir, tesis, dan disertasi. Gunakan [EYD edisi kelima](https://ejaan.kemdikbud.go.id/) sebagai referensi. Mahasiswa jangan malas membaca.
+To do list (sebagian) penulisan tugas akhir, tesis, dan disertasi. Gunakan [EYD edisi kelima](https://ejaan.kemendikdasmen.go.id/) sebagai referensi. Mahasiswa jangan malas membaca.
+
+Berikut poin-poin yang sering perlu diperhatika:
 
 - Istilah asing ditulis dengan _italics_
 - Pastikan semua gambar dan tabel mempunyai _caption_
